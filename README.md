@@ -1,10 +1,10 @@
 
-## About Me
+# About Me
 
-Interested in Computer Vision, Deep Learning, and Remote Sensing.
+Passionate about computer vision and deep learning.
 
-### Research Interests
+## Research Interests
 
 - Computer Vision
-- Remote Sensing Image Matching
-- Deep Learning
+- Image Matching & Registration
+- Multimodal Remote Sensing
